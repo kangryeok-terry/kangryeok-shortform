@@ -1,0 +1,19 @@
+{
+  "name": "강려크 숏폼",
+  "short_name": "강려크 숏폼",
+  "description": "강려크 숏폼 — 10·20·60초 숏폼 편집기 (내 폰에서만 처리)",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f8fafc",
+  "theme_color": "#1a73e8",
+  "icons": [
+    { "src": "icon-192.png?v=1", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png?v=1", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png?v=1", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "icon-192.webp?v=1", "sizes": "192x192", "type": "image/webp", "purpose": "any" },
+    { "src": "icon-512.webp?v=1", "sizes": "512x512", "type": "image/webp", "purpose": "any" }
+  ]
+}
